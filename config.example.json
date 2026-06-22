@@ -1,0 +1,11 @@
+{
+  "debugMode": true,
+  "timeInterval": 1,
+  "totalRecordingTime": 60,
+  "targetUrl": "https://url.url",
+  "outputFolder": "folder",
+  "username": "username",
+  "password": "password",
+  "resolution_width": 1920,
+  "resolution_height": 1080
+}
