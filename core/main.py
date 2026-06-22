@@ -1,5 +1,5 @@
-from config_handler import Config
-from web_monitor import WebMonitor
+from .config_handler import Config
+from .web_monitor import WebMonitor
 
 def main():
     """

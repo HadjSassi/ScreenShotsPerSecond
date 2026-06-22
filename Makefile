@@ -19,7 +19,7 @@ run:
 		echo ">>> Activating virtual environment..."; \
 		. $(VENV_DIR)/bin/activate; \
 	fi
-	python script.py
+	python -m core.main
 
 clean:
 	@echo ">>> Removing virtual environment and __pycache__ directories..."

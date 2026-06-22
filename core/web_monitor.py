@@ -3,7 +3,7 @@ import time
 from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
 from selenium.webdriver.common.by import By
-from config_handler import Config
+from .config_handler import Config
 
 class WebMonitor:
     def __init__(self, config: Config):

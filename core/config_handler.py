@@ -3,6 +3,8 @@ import json
 
 class Config:
     def __init__(self, config_path="config.json"):
+        # We need to resolve the path relative to where the script is executed
+        # Assuming execution from root, 'config.json' is at the root.
         self.config_path = config_path
         self.data = self._load_config()
 
